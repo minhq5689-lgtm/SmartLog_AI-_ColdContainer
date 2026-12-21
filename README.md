@@ -4,9 +4,6 @@
 
 Đồ án Smart Logistics của nhóm 8 thành viên. Tài liệu mô tả thiết kế mô phỏng theo Chương 1. Các chỉ tiêu dưới đây là mục tiêu thử nghiệm. Nhóm chưa công bố kết quả huấn luyện hay triển khai thực tế.
 
-> **Câu hỏi nghiên cứu**  
-> Trên cùng một chuyến mô phỏng, AI giúp trung tâm điều hành nhận cảnh báo sớm hơn bao nhiêu phút so với cảnh báo theo ngưỡng? Có bao nhiêu lần báo sai và bỏ sót?
-
 [Workflow nghiệp vụ](#workflow) · [Pipeline huấn luyện](#training) · [Pipeline giám sát](#monitoring) · [Dữ liệu](#data) · [Kịch bản demo](#demo) · [Đánh giá](#evaluation)
 
 ## Phạm vi
