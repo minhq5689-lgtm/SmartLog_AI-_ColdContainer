@@ -2,7 +2,7 @@
 
 **Dự báo nhiệt độ và cảnh báo sớm cho container lạnh vận chuyển trái cây**
 
-Đồ án Smart Logistics của nhóm 8 thành viên. Tài liệu mô tả thiết kế mô phỏng theo Chương 1. Các chỉ tiêu dưới đây là mục tiêu thử nghiệm. Nhóm chưa công bố kết quả huấn luyện hay triển khai thực tế.
+Đồ án Smart Logistics của nhóm 6. Tài liệu mô tả thiết kế mô phỏng theo Chương 1. Các chỉ tiêu dưới đây là mục tiêu thử nghiệm. Nhóm chưa công bố kết quả huấn luyện hay triển khai thực tế.
 
 [Workflow nghiệp vụ](#workflow) · [Pipeline huấn luyện](#training) · [Pipeline giám sát](#monitoring) · [Dữ liệu](#data) · [Kịch bản demo](#demo) · [Đánh giá](#evaluation)
 
